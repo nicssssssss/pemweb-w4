@@ -1,0 +1,10 @@
+/* Style untuk Header */
+table tr:first-child td {
+    background-color: #4CAF50; /* warna hijau */
+    color: white;              /* teks jadi putih */
+    font-size: 20px;           /* ukuran teks lebih besar */
+    font-weight: bold;         /* teks tebal */
+    padding: 20px;             /* spasi dalam */
+    text-transform: uppercase; /* teks jadi huruf besar semua */
+    letter-spacing: 2px;       /* jarak antar huruf */
+}
